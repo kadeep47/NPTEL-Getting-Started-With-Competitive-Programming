@@ -1,0 +1,32 @@
+# Compiled binaries and build artifacts
+*.out
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dSYM/
+a.out
+
+# Local test inputs/outputs
+*.in
+input.txt
+output.txt
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor local state (keep shared CP template and snippets)
+.vscode/*
+!.vscode/base.cpp
+!.vscode/nptelcp.code-snippets
+.idea/
+*.swp
+*.swo
