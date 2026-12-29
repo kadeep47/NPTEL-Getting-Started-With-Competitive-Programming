@@ -1,8 +1,5 @@
 
 #include <bits/stdc++.h>
-#include <math.h>
-#include <algorithm>
-#include <vector>
 using namespace std;
 
 bool comp(const pair<int, int> &a, const pair<int, int> &b)

@@ -64,7 +64,7 @@ if(n==0)
 
 void solve()
 {
-    ll n, c = 0, ans = LONG_LONG_MAX;
+    ll n, c = 0, ans = LLONG_MAX;
     cin >> n;
     string sn;
     if (powerOfTwo(n) == true)
@@ -96,7 +96,7 @@ void solve()
                     bb = false;
                 }
             }
-            if (bb = true)
+            if (bb == true)
             {
                 if (j == s.length())
                 {
