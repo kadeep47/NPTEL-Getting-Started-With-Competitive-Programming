@@ -54,13 +54,13 @@ const int N = 1e6 + 1;
 void precompute() {}
 
 vector<int> parent;
-vector<int> size;
+vector<int> comp_size;
 vector<int> ranker;
 
 void maker(ll a)
 {
     parent[a] = a;
-    // size[a] = 1;
+    // comp_size[a] = 1;
     ranker[a] =0;
 }
 
@@ -93,7 +93,7 @@ void unionbyrank(int a, int b) {
 //         if (a < b)
 //             swap(a, b);
 //         parent[b] = a;
-//         size[a] += size[b];
+//         comp_size[a] += comp_size[b];
 //     }
 // }
 
@@ -109,7 +109,7 @@ void solve()
     vector<pair<int, int>> v;
 
     parent.resize(n);
-    size.resize(n);
+    comp_size.resize(n);
     ranker.resize(n);
 
     rep(i,0,n){
@@ -143,8 +143,8 @@ void solve()
 
 
     rep(i,0,n){
-        if(i = find_parent(3)){
-            cout <<  "ranke r" << ranker[i ] <<endl;
+        if(i == find_parent(3)){
+            cout << "ranker " << ranker[i] << endl;
         }
         cout << ranker[i] << " ";
     }cout <<endl;
